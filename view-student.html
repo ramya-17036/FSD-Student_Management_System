@@ -4,21 +4,106 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        nav{
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a:hover{
+            color: yellow;
+        }
+        nav a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+            padding: 15px;
+            margin: 30px;
+            
+        }
+        body{
+            background-color:beige;
+            padding: 10px;
+        }
+        form{ 
+            border:1px  brown;
+            border-radius: 10px;
+            width:350px;
+            padding: 20px;
+            margin: 50px auto;
+            text-align: center;
+            background-color: whitesmoke;
+            
+        }
+        label{
+            text-align: left;
+            margin-top: 200px;
+            font-size: 25px;
+            
+        }
+        input{
+            width: 200px;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        button{
+            border-radius: 10px;
+            padding: 10px;
+            margin-top: 10px;
+            background-color:burlywood;
+        }
+        h1{
+            text-align: center;
+        }
+        table{
+            width:90%;
+            margin: auto;
+            border: 1px none white;
+            background-color: wheat;
+            border-collapse: collapse;
+        }
+        th,td{
+            border: 1px  black;
+            text-align: center;
+            padding: 12px;
+            
+        }
+        tbody tr:nth-child(odd){
+            background-color:whitesmoke;
+        }
+        tbody tr:nth-child(even){
+            background-color:rgb(253, 207, 192);
+        }
+        td a{
+            color: blue;
+                }
+        td a:hover{
+            color: red;
+        }
+        </style>
+        
 </head>
 <body>
+    <nav>
     <a href="dashboard.html">Dashboard</a>
         <a href="add-student.html">Add Student</a>
         <a href="view-student.html">View Student</a>
         <a href="edit-student.html">Edit Student</a>
         <a href="logout.html">Logout</a>
+        </nav>
     <h1>Student Data</h1>
     <table>
-        <tr>
+        <thead>
+            <tr>
             <th>Roll no</th>
             <th>Name</th>
             <th>Branch</th>
             <th>CGPA</th>
+            <th colspan="2">Operations</th>
         </tr>
+        </thead>
+        <tbody>
         <tr>
             <td>1</td>
             <td>Ramya</td>
@@ -43,6 +128,31 @@
             <td><a href="edit-student.html">Edit</a></td>
             <td><a href="delete-student.html">Delete</a></td>
         </tr>
+        <tr>
+            <td>4</td>
+            <td>Sreehitha</td>
+            <td>CSE</td>
+            <td>9.15</td>
+            <td><a href="edit-student.html">Edit</a></td>
+            <td><a href="delete-student.html">Delete</a></td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Mohith</td>
+            <td>CSE</td>
+            <td>9.18</td>
+            <td><a href="edit-student.html">Edit</a></td>
+            <td><a href="delete-student.html">Delete</a></td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Sathwik</td>
+            <td>CSE</td>
+            <td>9.5</td>
+            <td><a href="edit-student.html">Edit</a></td>
+            <td><a href="delete-student.html">Delete</a></td>
+            </tr>
+        </tbody>
     </table>
 </body>
 </html>

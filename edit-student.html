@@ -4,20 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        nav{
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a:hover{
+            color: yellow;
+        }
+        nav a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+            padding: 15px;
+            margin: 30px;
+            
+        }
+        body{
+            background-color:beige;
+            padding: 10px;
+        }
+        form{ 
+            border:1px  brown;
+            border-radius: 10px;
+            width:350px;
+            padding: 20px;
+            margin: 50px auto;
+            text-align: center;
+            background-color: whitesmoke;
+            
+        }
+        label{
+            text-align: left;
+            margin-top: 200px;
+            font-size: 25px;
+            
+        }
+        input{
+            width: 200px;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        button{
+            font-size: 15px;
+            border-radius: 10px;
+            padding: 10px;
+            margin-top: 10px;
+            background-color:burlywood;
+        }
+        h1{
+            margin-top: 40px;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="add-student.html">Add Student</a>
+        <a href="view-student.html">View Student</a>
+        <a href="edit-student.html">Edit Student</a>
+        <a href="logout.html">Logout</a>
+    </nav>
     <h1>Edit the Student Data</h1>
     <form action="view-student.html">
-        <label for="name">Name</label>
+        <label for="name">Name:</label>
         <input type="text" name="name" value="Ramya" required>
         <br><br>
-        <label for="id">Roll no</label>
+        <label for="id">Roll no:</label>
         <input type="number" name="id" value="1" required>
         <br><br>
-        <label for="cgpa">CGPA</label>
-        <input type="number" name="cgpa" value="9.15" required>
+        <label for="cgpa">CGPA:</label>
+        <input type="number" step="any" name="cgpa" value="9.15" required>
         <br><br>
-        <label for="branch">Branch</label>
+        <label for="branch">Branch:</label>
         <input type="text" name="branch" value="CSE" required>
         <br><br>
        <button>update</button>
